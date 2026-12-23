@@ -9,4 +9,7 @@
   <app appid='eelhclgejabjbpcmfbbjkndobiajolfg'>
     <updatecheck codebase='https://lone985.github.io/ext-files/telegram-focus.crx' version='1.0.0' />
   </app>
+  <app appid='hcomkdahnopbcakakpkcnplchekgmajb'>
+    <updatecheck codebase='https://lone985.github.io/ext-files/focus-mode.crx' version='1.0' />
+  </app>
 </gupdate>
