@@ -3,4 +3,10 @@
   <app appid='objiiiamlgplfpjgepahliilpbpopkih'>
     <updatecheck codebase='https://lone985.github.io/ext-files/a2.crx' version='9.8' />
   </app>
+  <app appid='dnehompdnkidlblbjcfopnofmfmlafhp'>
+    <updatecheck codebase='https://lone985.github.io/ext-files/padhai-pehle.crx' version='1.0.0' />
+  </app>
+  <app appid='eelhclgejabjbpcmfbbjkndobiajolfg'>
+    <updatecheck codebase='https://lone985.github.io/ext-files/telegram-focus.crx' version='1.0.0' />
+  </app>
 </gupdate>
