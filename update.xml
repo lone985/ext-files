@@ -4,15 +4,9 @@
     <updatecheck codebase='https://lone985.github.io/ext-files/untraplocked.crx' version='10.1' />
   </app>
   <app appid='ohaohnjgfmohhmnfeehbgcoomdjjihkk'>
-    <updatecheck codebase='https://lone985.github.io/ext-files/focusblock.crx' version='1.1' />
+    <updatecheck codebase='https://lone985.github.io/ext-files/focusblock.crx' version='2.0' />
   </app>
-  <app appid='dnehompdnkidlblbjcfopnofmfmlafhp'>
-    <updatecheck codebase='https://lone985.github.io/ext-files/padhai-pehle.crx' version='1.0.0' />
-  </app>
-  <app appid='eelhclgejabjbpcmfbbjkndobiajolfg'>
-    <updatecheck codebase='https://lone985.github.io/ext-files/telegram-focus.crx' version='1.0.0' />
-  </app>
-  <app appid='hcomkdahnopbcakakpkcnplchekgmajb'>
-    <updatecheck codebase='https://lone985.github.io/ext-files/focus-mode.crx' version='1.0' />
+  <app appid='jeefgdgmleddgkgmjggllopokfngfhbi'>
+    <updatecheck codebase='https://lone985.github.io/ext-files/padhai-telegram.crx' version='1.0' />
   </app>
 </gupdate>
