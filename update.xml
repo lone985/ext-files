@@ -9,4 +9,7 @@
   <app appid='hbpiooadnpejojfeehjidcbegfjdboaj'>
     <updatecheck codebase='https://lone985.github.io/ext-files/notrap.crx' version='10.4' />
   </app>
+  <app appid='namgminhfkbpoecmikcdkfjplebcbjan'>
+    <updatecheck codebase='https://lone985.github.io/ext-files/safefilter.crx' version='1.1' />
+  </app>
 </gupdate>
